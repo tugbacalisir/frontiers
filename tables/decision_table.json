@@ -1,0 +1,99 @@
+{
+  "alteplase": {
+    "DS": 0.052096052096052094,
+    "MS": 0.7077737077737077,
+    "MSU": 0.24013024013024012
+  },
+  "tenecteplase": {
+    "DS": 0.05155338488671822,
+    "MS": 0.8309591642924976,
+    "MSU": 0.11748745082078416
+  },
+  "shift_fraction": 0.14122914122914124,
+  "regions": [
+    {
+      "region": "low LVO, short transit",
+      "pi_LVO": [
+        0.05,
+        0.3
+      ],
+      "delta_T": [
+        0.0,
+        30.0
+      ],
+      "majority_ALT": "MS",
+      "majority_TNK": "MS",
+      "shift": false
+    },
+    {
+      "region": "low LVO, long transit",
+      "pi_LVO": [
+        0.05,
+        0.3
+      ],
+      "delta_T": [
+        30.0,
+        90.0
+      ],
+      "majority_ALT": "MSU",
+      "majority_TNK": "MS",
+      "shift": true
+    },
+    {
+      "region": "mid LVO, short transit",
+      "pi_LVO": [
+        0.3,
+        0.55
+      ],
+      "delta_T": [
+        0.0,
+        30.0
+      ],
+      "majority_ALT": "MS",
+      "majority_TNK": "MS",
+      "shift": false
+    },
+    {
+      "region": "mid LVO, long transit",
+      "pi_LVO": [
+        0.3,
+        0.55
+      ],
+      "delta_T": [
+        30.0,
+        90.0
+      ],
+      "majority_ALT": "MSU",
+      "majority_TNK": "MS",
+      "shift": true
+    },
+    {
+      "region": "high LVO, short transit",
+      "pi_LVO": [
+        0.55,
+        0.85
+      ],
+      "delta_T": [
+        0.0,
+        30.0
+      ],
+      "majority_ALT": "MS",
+      "majority_TNK": "MS",
+      "shift": false
+    },
+    {
+      "region": "high LVO, long transit",
+      "pi_LVO": [
+        0.55,
+        0.85
+      ],
+      "delta_T": [
+        30.0,
+        90.0
+      ],
+      "majority_ALT": "MS",
+      "majority_TNK": "MS",
+      "shift": false
+    }
+  ]
+}

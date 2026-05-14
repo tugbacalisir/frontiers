@@ -1,0 +1,29 @@
+{
+  "HERMES": {
+    "T_min": 270.0,
+    "model_OR_EVT_vs_control": 2.675739238378602,
+    "published_pooled_cOR": 2.49,
+    "published_cOR_lo": 1.76,
+    "published_cOR_hi": 3.53
+  },
+  "RACECAT": {
+    "pi_LVO": 0.414,
+    "dT_min": 30.0,
+    "model_p_MS": 0.6101303157338929,
+    "model_p_DS": 0.5763820636656214,
+    "model_OR_MS_vs_DS": 1.1501832022532956,
+    "model_RD_MS_minus_DS": 0.03374825206827148,
+    "published_cOR": 1.03,
+    "published_cOR_lo": 0.82,
+    "published_cOR_hi": 1.29
+  },
+  "AcT": {
+    "T_min": 120.0,
+    "model_p_ALT": 0.6765777818313669,
+    "model_p_TNK": 0.7156255600322018,
+    "model_RD": 0.03904777820083494,
+    "observed_RD": 0.021,
+    "observed_lo": -0.026,
+    "observed_hi": 0.069
+  }
+}

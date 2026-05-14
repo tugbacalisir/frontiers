@@ -1,0 +1,40 @@
+{
+  "high_LVO_small_dT": {
+    "fsd": {
+      "fsd_A_dominates_B": false,
+      "fsd_B_dominates_A": false,
+      "sup_diff": 0.44599999999999995,
+      "grid_min": 0.2648651392357787,
+      "grid_max": 0.8882705104976016
+    },
+    "ssd": {
+      "ssd_A_dominates_B": false,
+      "ssd_B_dominates_A": false,
+      "sup_diff": 0.04130138901867281
+    },
+    "MS_mean": 0.5937319934491051,
+    "DS_mean": 0.5524078857177647
+  },
+  "low_LVO_large_dT": {
+    "fsd": {
+      "fsd_A_dominates_B": false,
+      "fsd_B_dominates_A": false,
+      "sup_diff": 0.08999999999999997,
+      "grid_min": 0.566641325634863,
+      "grid_max": 0.7413642127644069
+    },
+    "ssd": {
+      "ssd_A_dominates_B": false,
+      "ssd_B_dominates_A": false,
+      "sup_diff": 0.004579232250372517
+    },
+    "MS_mean": 0.663915323662454,
+    "DS_mean": 0.6593405166296543
+  },
+  "MSU_marginal_LVO": {
+    "ALT": -0.007200873488666669,
+    "TNK": -0.004875826870273697,
+    "MSU_ALT_mean": 0.5632441408861173,
+    "MSU_TNK_mean": 0.5793812865509412
+  }
+}

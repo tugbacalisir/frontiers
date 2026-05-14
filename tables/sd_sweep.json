@@ -1,0 +1,23 @@
+{
+  "0.03": {
+    "sd_evt": 0.03,
+    "sd_ivt": 0.02,
+    "decisive_fraction_geq_0p95": 0.0,
+    "decisive_fraction_geq_0p80": 0.026048026048026047,
+    "mean_agreement": 0.6260225885225885
+  },
+  "0.06": {
+    "sd_evt": 0.06,
+    "sd_ivt": 0.039999999999999994,
+    "decisive_fraction_geq_0p95": 0.0,
+    "decisive_fraction_geq_0p80": 0.0,
+    "mean_agreement": 0.5470305928639262
+  },
+  "0.10": {
+    "sd_evt": 0.1,
+    "sd_ivt": 0.08,
+    "decisive_fraction_geq_0p95": 0.0,
+    "decisive_fraction_geq_0p80": 0.0,
+    "mean_agreement": 0.5016975308641975
+  }
+}
